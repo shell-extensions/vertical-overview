@@ -3,7 +3,8 @@
     "description" : "Bringing back vertically stacked workspaces",
     "original-author": "rens.althuis@gmail.com",
     "shell-version" : [
-        "42"
+        "42",
+        "50"
     ],
     "url" : "",
     "uuid" : "vertical-overview@RensAlthuis.github.com",
